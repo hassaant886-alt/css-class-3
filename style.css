@@ -1,0 +1,66 @@
+h1{
+    text-align: center;
+    text-transform: capitalize;
+    margin-top: 3px;
+    border: 3px rgb(57, 70, 185) dotted;
+    width:fit-content;
+    margin-left: 500px;
+}
+body{
+    background-color: rgb(95, 199, 199);
+}
+#nav{
+    
+    border: 4px white solid;
+    
+    
+    height: 60px;
+    background-color:black ;
+    padding-top: 5px;
+    
+}
+#amazon{
+    text-decoration:none;
+    color: #f08804;
+    
+}
+.box{
+    text-decoration: none;
+    margin: 0px 100px;
+    color: white;
+}
+#mail{
+    margin-left: 100px;
+    
+}
+#sub{
+    background-color: #f08804;
+}
+#div1{
+    height: 100px;
+    width: 100px;
+    border: 2px pink solid;
+    background-color: rgb(57, 48, 179);
+    margin: 50px 0px 20px 90px;
+    display: inline-block;
+}
+#div2{
+    height: 100px;
+    width: 100px;
+    border: 3px rgb(204, 45, 71) dotted;
+    background-color: rgb(31, 99, 31);
+    margin: 20px 0px 20px 60px;
+    
+
+}
+#div3{
+    height: 100px;
+    width: 100px;
+    border: 4px rgb(144, 184, 50) double;
+    background-color: bisque;
+    margin: 20px 0px 0px 0px;
+    
+}
+#footer{
+    margin-top: 0px;
+}
